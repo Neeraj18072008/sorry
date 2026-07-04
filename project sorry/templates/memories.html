@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Our Memories ❤️</title>
+
+    <!-- Google Font -->
+
+    <link rel="preconnect"
+          href="https://fonts.googleapis.com">
+
+    <link rel="preconnect"
+          href="https://fonts.gstatic.com"
+          crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+          rel="stylesheet">
+
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='css/memories.css') }}">
+
+</head>
+
+<body>
+
+<!-- ===========================
+BACKGROUND
+=========================== -->
+
+<div class="background">
+
+    <div class="blur blur1"></div>
+    <div class="blur blur2"></div>
+
+</div>
+
+
+<!-- ===========================
+SCRAPBOOK
+=========================== -->
+
+<div class="scrapbook">
+
+    <h1>
+
+        📸 Our Beautiful Memories
+
+    </h1>
+
+    <p class="subtitle">
+
+        Every picture holds a moment...
+        every moment holds a feeling. ❤️
+
+    </p>
+
+    <!-- MEMORY 1 -->
+
+    <div class="memory left">
+
+        <div class="photo">
+
+            <img src="{{ url_for('static', filename='images/us.jpeg') }}"
+                 alt="Memory">
+
+        </div>
+
+        <div class="note">
+
+            <h2>
+
+                Our Smile ❤️
+
+            </h2>
+
+            <p>
+
+                This photo always reminds me that
+                happiness was never about the place...
+                it was about being with you.
+
+            </p>
+
+        </div>
+
+    </div>
+
+
+    <!-- MEMORY 2 -->
+
+    <div class="memory right">
+
+        <div class="note">
+
+            <h2>
+
+                The Little Moments 🌸
+
+            </h2>
+
+            <p>
+
+                Sometimes the smallest memories
+                become the biggest reasons
+                to smile later.
+
+            </p>
+
+        </div>
+
+        <div class="photo">
+
+            <img src="{{ url_for('static', filename='images/us4.jpeg') }}"
+                 alt="Memory">
+
+        </div>
+
+    </div>
+
+
+    <!-- MEMORY 3 -->
+
+    <div class="memory left">
+
+        <div class="photo">
+
+            <img src="{{ url_for('static', filename='images/us3.jpeg') }}"
+                 alt="Memory">
+
+        </div>
+
+        <div class="note">
+
+            <h2>
+
+                A Promise 🌹
+
+            </h2>
+
+            <p>
+
+                If I could relive one chapter,
+                I'd choose every moment
+                that had you in it.
+
+            </p>
+
+        </div>
+
+    </div>
+
+
+    <!-- Ending -->
+
+    <div class="ending">
+
+        <h2>
+
+            Thank You...
+
+        </h2>
+
+        <p>
+
+            Thank you for being a beautiful
+            part of my life.
+
+            No matter what happens,
+            these memories will always
+            be special to me.
+
+        </p>
+
+        <button id="giftBtn">
+
+            Open My Gifts 🎁
+
+        </button>
+
+    </div>
+
+</div>
+
+
+<audio id="bgMusic" loop>
+
+    <source src="{{ url_for('static', filename='music/music.mp3') }}"
+            type="audio/mpeg">
+
+</audio>
+
+<script src="{{ url_for('static', filename='js/memories.js') }}"></script>
+
+</body>
+
+</html>

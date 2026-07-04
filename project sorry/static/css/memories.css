@@ -1,0 +1,1074 @@
+/* ==========================================
+   RESET
+========================================== */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+
+    font-family:'Poppins',sans-serif;
+
+    background:#fff5f7;
+
+    color:#4a4a4a;
+
+    overflow-x:hidden;
+
+    position:relative;
+
+}
+
+
+/* ==========================================
+   BACKGROUND
+========================================== */
+
+.background{
+
+    position:fixed;
+
+    inset:0;
+
+    z-index:-3;
+
+    overflow:hidden;
+
+}
+
+.blur{
+
+    position:absolute;
+
+    border-radius:50%;
+
+    filter:blur(120px);
+
+    opacity:.45;
+
+}
+
+.blur1{
+
+    width:380px;
+    height:380px;
+
+    background:#ffd2e1;
+
+    top:-120px;
+    left:-120px;
+
+}
+
+.blur2{
+
+    width:350px;
+    height:350px;
+
+    background:#dcc8ff;
+
+    right:-100px;
+    bottom:-100px;
+
+}
+
+
+/* ==========================================
+   SCRAPBOOK
+========================================== */
+
+.scrapbook{
+
+    width:min(92%,1200px);
+
+    margin:auto;
+
+    padding:60px 20px 80px;
+
+}
+
+
+/* ==========================================
+   TITLE
+========================================== */
+
+.scrapbook h1{
+
+    text-align:center;
+
+    font-size:46px;
+
+    color:#d65083;
+
+    margin-bottom:12px;
+
+}
+
+.subtitle{
+
+    text-align:center;
+
+    max-width:650px;
+
+    margin:0 auto 60px;
+
+    color:#777;
+
+    font-size:20px;
+
+    line-height:1.8;
+
+}
+
+
+/* ==========================================
+   MEMORY BLOCK
+========================================== */
+
+.memory{
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    gap:45px;
+
+    margin-bottom:80px;
+
+}
+
+.memory.right{
+
+    flex-direction:row-reverse;
+
+}
+
+
+/* ==========================================
+   PHOTO
+========================================== */
+
+.photo{
+
+    width:280px;
+
+    background:white;
+
+    padding:14px;
+
+    border-radius:22px;
+
+    box-shadow:
+
+    0 18px 45px rgba(0,0,0,.12);
+
+    transform:rotate(-3deg);
+
+}
+
+.memory.right .photo{
+
+    transform:rotate(3deg);
+
+}
+
+.photo img{
+
+    width:100%;
+
+    height:360px;
+
+    object-fit:cover;
+
+    border-radius:16px;
+
+}
+
+
+/* ==========================================
+   NOTE
+========================================== */
+
+.note{
+
+    flex:1;
+
+    background:#fffdfa;
+
+    padding:35px;
+
+    border-radius:24px;
+
+    box-shadow:
+
+    0 15px 35px rgba(0,0,0,.08);
+
+    border:1px solid rgba(255,210,225,.5);
+
+}
+
+.note h2{
+
+    color:#d65083;
+
+    font-size:30px;
+
+    margin-bottom:18px;
+
+}
+
+.note p{
+
+    font-size:20px;
+
+    line-height:2;
+
+    color:#555;
+
+}
+
+
+/* ==========================================
+   ENDING
+========================================== */
+
+.ending{
+
+    margin-top:50px;
+
+    text-align:center;
+
+    background:#fffdfa;
+
+    border-radius:30px;
+
+    padding:45px;
+
+    box-shadow:
+
+    0 18px 40px rgba(0,0,0,.08);
+
+}
+
+.ending h2{
+
+    color:#d65083;
+
+    font-size:34px;
+
+    margin-bottom:20px;
+
+}
+
+.ending p{
+
+    max-width:650px;
+
+    margin:auto;
+
+    font-size:20px;
+
+    line-height:2;
+
+    color:#666;
+
+}
+
+
+/* ==========================================
+   BUTTON
+========================================== */
+
+#giftBtn{
+
+    margin-top:35px;
+
+    border:none;
+
+    outline:none;
+
+    padding:18px 42px;
+
+    border-radius:50px;
+
+    background:linear-gradient(
+    135deg,
+    #ff78aa,
+    #b07dff
+    );
+
+    color:white;
+
+    font-size:19px;
+
+    font-weight:600;
+
+    cursor:pointer;
+
+    box-shadow:
+
+    0 18px 35px rgba(255,120,170,.35);
+
+    transition:.35s;
+
+}
+
+#giftBtn:hover{
+
+    transform:translateY(-5px);
+
+    box-shadow:
+
+    0 24px 45px rgba(255,120,170,.45);
+
+}/* ==========================================
+   RESET
+========================================== */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+
+    font-family:'Poppins',sans-serif;
+
+    background:#fff5f7;
+
+    color:#4a4a4a;
+
+    overflow-x:hidden;
+
+    position:relative;
+
+}
+
+
+/* ==========================================
+   BACKGROUND
+========================================== */
+
+.background{
+
+    position:fixed;
+
+    inset:0;
+
+    z-index:-3;
+
+    overflow:hidden;
+
+}
+
+.blur{
+
+    position:absolute;
+
+    border-radius:50%;
+
+    filter:blur(120px);
+
+    opacity:.45;
+
+}
+
+.blur1{
+
+    width:380px;
+    height:380px;
+
+    background:#ffd2e1;
+
+    top:-120px;
+    left:-120px;
+
+}
+
+.blur2{
+
+    width:350px;
+    height:350px;
+
+    background:#dcc8ff;
+
+    right:-100px;
+    bottom:-100px;
+
+}
+
+
+/* ==========================================
+   SCRAPBOOK
+========================================== */
+
+.scrapbook{
+
+    width:min(92%,1200px);
+
+    margin:auto;
+
+    padding:60px 20px 80px;
+
+}
+
+
+/* ==========================================
+   TITLE
+========================================== */
+
+.scrapbook h1{
+
+    text-align:center;
+
+    font-size:46px;
+
+    color:#d65083;
+
+    margin-bottom:12px;
+
+}
+
+.subtitle{
+
+    text-align:center;
+
+    max-width:650px;
+
+    margin:0 auto 60px;
+
+    color:#777;
+
+    font-size:20px;
+
+    line-height:1.8;
+
+}
+
+
+/* ==========================================
+   MEMORY BLOCK
+========================================== */
+
+.memory{
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    gap:45px;
+
+    margin-bottom:80px;
+
+}
+
+.memory.right{
+
+    flex-direction:row-reverse;
+
+}
+
+
+/* ==========================================
+   PHOTO
+========================================== */
+
+.photo{
+
+    width:280px;
+
+    background:white;
+
+    padding:14px;
+
+    border-radius:22px;
+
+    box-shadow:
+
+    0 18px 45px rgba(0,0,0,.12);
+
+    transform:rotate(-3deg);
+
+}
+
+.memory.right .photo{
+
+    transform:rotate(3deg);
+
+}
+
+.photo img{
+
+    width:100%;
+
+    height:360px;
+
+    object-fit:cover;
+
+    border-radius:16px;
+
+}
+
+
+/* ==========================================
+   NOTE
+========================================== */
+
+.note{
+
+    flex:1;
+
+    background:#fffdfa;
+
+    padding:35px;
+
+    border-radius:24px;
+
+    box-shadow:
+
+    0 15px 35px rgba(0,0,0,.08);
+
+    border:1px solid rgba(255,210,225,.5);
+
+}
+
+.note h2{
+
+    color:#d65083;
+
+    font-size:30px;
+
+    margin-bottom:18px;
+
+}
+
+.note p{
+
+    font-size:20px;
+
+    line-height:2;
+
+    color:#555;
+
+}
+
+
+/* ==========================================
+   ENDING
+========================================== */
+
+.ending{
+
+    margin-top:50px;
+
+    text-align:center;
+
+    background:#fffdfa;
+
+    border-radius:30px;
+
+    padding:45px;
+
+    box-shadow:
+
+    0 18px 40px rgba(0,0,0,.08);
+
+}
+
+.ending h2{
+
+    color:#d65083;
+
+    font-size:34px;
+
+    margin-bottom:20px;
+
+}
+
+.ending p{
+
+    max-width:650px;
+
+    margin:auto;
+
+    font-size:20px;
+
+    line-height:2;
+
+    color:#666;
+
+}
+
+
+/* ==========================================
+   BUTTON
+========================================== */
+
+#giftBtn{
+
+    margin-top:35px;
+
+    border:none;
+
+    outline:none;
+
+    padding:18px 42px;
+
+    border-radius:50px;
+
+    background:linear-gradient(
+    135deg,
+    #ff78aa,
+    #b07dff
+    );
+
+    color:white;
+
+    font-size:19px;
+
+    font-weight:600;
+
+    cursor:pointer;
+
+    box-shadow:
+
+    0 18px 35px rgba(255,120,170,.35);
+
+    transition:.35s;
+
+}
+
+#giftBtn:hover{
+
+    transform:translateY(-5px);
+
+    box-shadow:
+
+    0 24px 45px rgba(255,120,170,.45);
+
+}
+/* ==========================================
+   SCRAPBOOK DECORATIONS
+========================================== */
+
+.photo{
+    position:relative;
+    transition:.45s ease;
+}
+
+.photo::before{
+
+    content:"";
+
+    position:absolute;
+
+    width:70px;
+    height:22px;
+
+    background:rgba(255,225,150,.8);
+
+    top:-10px;
+    left:50%;
+
+    transform:translateX(-50%) rotate(-5deg);
+
+    border-radius:4px;
+
+    opacity:.85;
+
+}
+
+.photo:hover{
+
+    transform:rotate(0deg) scale(1.04);
+
+}
+
+.memory.right .photo:hover{
+
+    transform:rotate(0deg) scale(1.04);
+
+}
+
+.photo img{
+
+    transition:.45s;
+
+}
+
+.photo:hover img{
+
+    transform:scale(1.03);
+
+}
+
+
+/* ==========================================
+   NOTE CARD
+========================================== */
+
+.note{
+
+    transition:.35s;
+
+}
+
+.note:hover{
+
+    transform:translateY(-6px);
+
+    box-shadow:
+
+    0 22px 45px rgba(0,0,0,.12);
+
+}
+
+
+/* ==========================================
+   TITLE ANIMATION
+========================================== */
+
+.scrapbook h1{
+
+    animation:fadeDown .9s ease;
+
+}
+
+.subtitle{
+
+    animation:fadeDown 1.2s ease;
+
+}
+
+
+/* ==========================================
+   MEMORY ANIMATION
+========================================== */
+
+.memory{
+
+    animation:fadeUp .9s ease both;
+
+}
+
+
+/* ==========================================
+   END CARD
+========================================== */
+
+.ending{
+
+    transition:.4s;
+
+}
+
+.ending:hover{
+
+    transform:translateY(-5px);
+
+}
+
+
+/* ==========================================
+   BUTTON
+========================================== */
+
+#giftBtn:active{
+
+    transform:scale(.97);
+
+}
+
+
+/* ==========================================
+   ANIMATIONS
+========================================== */
+
+@keyframes fadeUp{
+
+    from{
+
+        opacity:0;
+
+        transform:translateY(40px);
+
+    }
+
+    to{
+
+        opacity:1;
+
+        transform:translateY(0);
+
+    }
+
+}
+
+@keyframes fadeDown{
+
+    from{
+
+        opacity:0;
+
+        transform:translateY(-30px);
+
+    }
+
+    to{
+
+        opacity:1;
+
+        transform:translateY(0);
+
+    }
+
+}
+
+
+/* ==========================================
+   TABLET
+========================================== */
+
+@media(max-width:1000px){
+
+.memory{
+
+    flex-direction:column;
+
+    text-align:center;
+
+}
+
+.memory.right{
+
+    flex-direction:column;
+
+}
+
+.photo{
+
+    transform:none;
+
+}
+
+.note{
+
+    width:100%;
+
+}
+
+.scrapbook h1{
+
+    font-size:38px;
+
+}
+
+.subtitle{
+
+    font-size:18px;
+
+}
+
+.note h2{
+
+    font-size:28px;
+
+}
+
+.note p{
+
+    font-size:18px;
+
+}
+
+}
+
+
+/* ==========================================
+   MOBILE
+========================================== */
+
+@media(max-width:768px){
+
+.scrapbook{
+
+    padding:35px 15px 60px;
+
+}
+
+.scrapbook h1{
+
+    font-size:32px;
+
+}
+
+.subtitle{
+
+    font-size:17px;
+
+    margin-bottom:40px;
+
+}
+
+.memory{
+
+    margin-bottom:55px;
+
+    gap:25px;
+
+}
+
+.photo{
+
+    width:220px;
+
+}
+
+.photo img{
+
+    height:290px;
+
+}
+
+.note{
+
+    padding:25px;
+
+}
+
+.note h2{
+
+    font-size:24px;
+
+}
+
+.note p{
+
+    font-size:17px;
+
+    line-height:1.8;
+
+}
+
+.ending{
+
+    padding:30px 20px;
+
+}
+
+.ending h2{
+
+    font-size:28px;
+
+}
+
+.ending p{
+
+    font-size:17px;
+
+}
+
+#giftBtn{
+
+    width:100%;
+
+    font-size:18px;
+
+}
+
+}
+
+
+/* ==========================================
+   SMALL PHONES
+========================================== */
+
+@media(max-width:420px){
+
+.scrapbook h1{
+
+    font-size:28px;
+
+}
+
+.subtitle{
+
+    font-size:15px;
+
+}
+
+.photo{
+
+    width:190px;
+
+    padding:10px;
+
+}
+
+.photo img{
+
+    height:240px;
+
+}
+
+.note{
+
+    padding:20px;
+
+}
+
+.note h2{
+
+    font-size:22px;
+
+}
+
+.note p{
+
+    font-size:16px;
+
+}
+
+.ending{
+
+    border-radius:22px;
+
+}
+
+.ending h2{
+
+    font-size:24px;
+
+}
+
+.ending p{
+
+    font-size:15px;
+
+}
+
+#giftBtn{
+
+    padding:15px;
+
+    font-size:16px;
+
+}
+
+}

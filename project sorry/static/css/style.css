@@ -1,0 +1,503 @@
+/* ===========================
+   RESET
+=========================== */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:'Poppins',sans-serif;
+    overflow:hidden;
+    height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    position:relative;
+    background:linear-gradient(to bottom,#050816,#0d1b3d,#162a56);
+}
+
+/* ===========================
+   STARS
+=========================== */
+
+.stars{
+    position:absolute;
+    width:100%;
+    height:100%;
+    background-image:
+        radial-gradient(2px 2px at 20px 30px,#ffffff,transparent),
+        radial-gradient(2px 2px at 120px 80px,#ffffff,transparent),
+        radial-gradient(1px 1px at 250px 180px,#ffffff,transparent),
+        radial-gradient(2px 2px at 400px 50px,#ffffff,transparent),
+        radial-gradient(2px 2px at 600px 120px,#ffffff,transparent),
+        radial-gradient(2px 2px at 850px 200px,#ffffff,transparent),
+        radial-gradient(2px 2px at 1050px 80px,#ffffff,transparent);
+    background-repeat:repeat;
+    animation:twinkle 6s linear infinite;
+    opacity:.9;
+}
+
+/* ===========================
+   MOON
+=========================== */
+
+.moon{
+
+    position:absolute;
+
+    top:50px;
+
+    right:60px;
+
+    width:140px;
+
+    height:140px;
+
+    border-radius:50%;
+
+    background:#fff8d6;
+
+    box-shadow:
+    0 0 30px white,
+    0 0 60px white,
+    0 0 120px rgba(255,255,255,.5);
+
+    animation:moonGlow 4s ease-in-out infinite alternate;
+}
+
+/* ===========================
+   CARD
+=========================== */
+
+.card{
+
+    width:450px;
+
+    padding:45px;
+
+    border-radius:30px;
+
+    background:rgba(255,255,255,.12);
+
+    backdrop-filter:blur(18px);
+
+    border:1px solid rgba(255,255,255,.18);
+
+    text-align:center;
+
+    color:white;
+
+    box-shadow:
+    0 25px 60px rgba(0,0,0,.35);
+
+    animation:floatCard 5s ease-in-out infinite;
+
+    z-index:5;
+}
+
+.card h1{
+
+    font-family:'Great Vibes',cursive;
+
+    font-size:52px;
+
+    margin:20px 0;
+
+    color:white;
+}
+
+.card h2{
+
+    font-size:40px;
+}
+
+.card p{
+
+    font-size:18px;
+
+    line-height:1.9;
+
+    color:#ececec;
+
+    margin-bottom:35px;
+}
+
+/* ===========================
+   BUTTON
+=========================== */
+
+button{
+
+    padding:18px 50px;
+
+    font-size:19px;
+
+    font-weight:600;
+
+    letter-spacing:.5px;
+
+    transition:.4s;
+}
+
+button:hover{
+
+transform:translateY(-6px) scale(1.05);
+
+box-shadow:
+    0 0 20px #ff4f8b,
+
+    0 0 50px #ff4f8b,
+
+    0 0 80px rgba(255,79,139,.5);
+
+}
+
+/* ===========================
+   FOOTER TEXT
+=========================== */
+
+.made{
+
+    margin-top:30px;
+
+    color:#ffd6e6;
+
+    font-size:14px;
+
+    opacity:.9;
+}
+
+/* ===========================
+   FLOATING HEARTS
+=========================== */
+
+.heart{
+
+    position:absolute;
+
+    font-size:30px;
+
+    animation:heartFloat linear infinite;
+
+    opacity:.75;
+}
+
+.h1{
+
+    left:8%;
+
+    animation-duration:10s;
+
+    animation-delay:0s;
+}
+
+.h2{
+
+    left:25%;
+
+    animation-duration:12s;
+
+    animation-delay:2s;
+}
+
+.h3{
+
+    left:70%;
+
+    animation-duration:9s;
+
+    animation-delay:4s;
+}
+
+.h4{
+
+    left:88%;
+
+    animation-duration:11s;
+
+    animation-delay:1s;
+}
+
+/* ===========================
+   SHOOTING STAR
+=========================== */
+
+.shooting-star{
+
+    position:absolute;
+
+    width:3px;
+
+    height:3px;
+
+    background:white;
+
+    border-radius:50%;
+
+    box-shadow:0 0 15px white;
+
+    top:120px;
+
+    left:-100px;
+
+    animation:shoot 8s linear infinite;
+}
+
+/* ===========================
+   ANIMATIONS
+=========================== */
+
+@keyframes floatCard{
+
+    0%,100%{
+
+        transform:translateY(0px);
+    }
+
+    50%{
+
+        transform:translateY(-15px);
+    }
+
+}
+
+@keyframes moonGlow{
+
+    from{
+
+        box-shadow:
+        0 0 30px white,
+        0 0 60px white;
+    }
+
+    to{
+
+        box-shadow:
+        0 0 50px white,
+        0 0 120px white,
+        0 0 180px rgba(255,255,255,.5);
+    }
+
+}
+
+@keyframes twinkle{
+
+    0%{
+
+        opacity:.6;
+    }
+
+    50%{
+
+        opacity:1;
+    }
+
+    100%{
+
+        opacity:.6;
+    }
+
+}
+
+@keyframes heartFloat{
+
+    from{
+
+        bottom:-60px;
+
+        transform:translateX(0);
+
+        opacity:0;
+    }
+
+    20%{
+
+        opacity:1;
+    }
+
+    50%{
+
+        transform:translateX(20px);
+    }
+
+    80%{
+
+        transform:translateX(-20px);
+    }
+
+    to{
+
+        bottom:110%;
+
+        opacity:0;
+    }
+
+}
+
+@keyframes shoot{
+
+    0%{
+
+        transform:translateX(0) translateY(0);
+
+        opacity:0;
+    }
+
+    5%{
+
+        opacity:1;
+    }
+
+    25%{
+
+        transform:translateX(900px) translateY(250px);
+
+        opacity:1;
+    }
+
+    26%{
+
+        opacity:0;
+    }
+
+    100%{
+
+        opacity:0;
+    }
+
+}
+
+/* ===========================
+   MOBILE
+=========================== */
+
+@media(max-width:768px){
+
+    .card{
+
+        width:92%;
+
+        padding:35px 25px;
+
+    }
+
+    .card h1{
+
+        font-size:42px;
+
+    }
+
+    .card p{
+
+        font-size:18px;
+
+    }
+
+    button{
+
+        width:100%;
+
+    }
+
+    .moon{
+
+        width:80px;
+
+        height:80px;
+
+        top:20px;
+
+        right:20px;
+
+    }
+
+}
+
+/* Floating Hearts */
+
+.floating-heart{
+
+position:fixed;
+
+bottom:-50px;
+
+color:#ff5c93;
+
+pointer-events:none;
+
+animation:heartUp linear forwards;
+
+z-index:2;
+
+}
+
+@keyframes heartUp{
+
+0%{
+
+transform:translateY(0) scale(.5);
+
+opacity:0;
+
+}
+
+20%{
+
+opacity:1;
+
+}
+
+100%{
+
+transform:translateY(-120vh) scale(1.3);
+
+opacity:0;
+
+}
+
+}
+
+/* Cursor Glow */
+
+.cursor-glow{
+
+position:fixed;
+
+width:12px;
+
+height:12px;
+
+border-radius:50%;
+
+background:white;
+
+pointer-events:none;
+
+filter:blur(4px);
+
+animation:fadeGlow .6s linear forwards;
+
+}
+
+@keyframes fadeGlow{
+
+from{
+
+opacity:.8;
+
+transform:scale(1);
+
+}
+
+to{
+
+opacity:0;
+
+transform:scale(4);
+
+}
+
+}

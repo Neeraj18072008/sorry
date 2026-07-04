@@ -1,0 +1,652 @@
+/* ==========================================
+   RESET
+========================================== */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+
+    font-family:'Poppins',sans-serif;
+
+    background:#fff5f7;
+
+    min-height:100vh;
+
+    overflow-x:hidden;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    padding:25px;
+
+    color:#444;
+
+}
+
+
+/* ==========================================
+   BACKGROUND
+========================================== */
+
+.background{
+
+    position:fixed;
+
+    inset:0;
+
+    overflow:hidden;
+
+    z-index:-2;
+
+}
+
+.blur{
+
+    position:absolute;
+
+    border-radius:50%;
+
+    filter:blur(120px);
+
+    opacity:.45;
+
+}
+
+.blur1{
+
+    width:380px;
+    height:380px;
+
+    background:#ffd4e2;
+
+    top:-120px;
+    left:-120px;
+
+}
+
+.blur2{
+
+    width:360px;
+    height:360px;
+
+    background:#dcc8ff;
+
+    right:-120px;
+    bottom:-120px;
+
+}
+
+
+/* ==========================================
+   FINAL CARD
+========================================== */
+
+.final-card{
+
+    width:96%;
+
+    max-width:1100px;
+
+    min-height:760px;
+
+    background:#fffdfb;
+
+    border-radius:40px;
+
+    padding:70px;
+
+    text-align:center;
+
+    box-shadow:
+    0 35px 90px rgba(0,0,0,.12);
+
+    border:1px solid rgba(255,210,225,.5);
+
+    position:relative;
+
+}
+
+
+/* ==========================================
+   HEART
+========================================== */
+
+.heart{
+
+    font-size:90px;
+
+    margin-bottom:25px;
+
+    animation:pulse 2s infinite;
+
+}
+
+
+/* ==========================================
+   TITLE
+========================================== */
+
+.final-card h1{
+
+    font-size:72px;
+
+    color:#d65083;
+
+    margin-bottom:35px;
+
+}
+
+
+/* ==========================================
+   MESSAGE
+========================================== */
+
+.final-card p{
+
+    font-size:26px;
+
+    line-height:2.2;
+
+    max-width:820px;
+
+    margin:auto;
+
+    margin-bottom:55px;
+
+}
+
+
+/* ==========================================
+   BUTTON AREA
+========================================== */
+
+.buttons{
+
+    display:flex;
+
+    justify-content:center;
+
+    gap:20px;
+
+    flex-wrap:wrap;
+
+}
+
+
+/* ==========================================
+   BUTTONS
+========================================== */
+
+.buttons button{
+
+    border:none;
+
+    cursor:pointer;
+
+    border-radius:50px;
+
+    padding:22px 60px;
+
+    font-size:24px;
+
+    border-radius:60px;
+
+    font-weight:600;
+
+    transition:.35s;
+
+}
+
+#yesBtn{
+
+    background:linear-gradient(
+        135deg,
+        #ff79aa,
+        #b07dff
+    );
+
+    color:white;
+
+    box-shadow:
+    0 18px 40px rgba(255,120,170,.35);
+
+}
+
+#thinkBtn{
+
+    background:white;
+
+    color:#d65083;
+
+    border:2px solid #f2bfd0;
+
+}
+
+.buttons button:hover{
+
+    transform:translateY(-5px);
+
+}
+
+
+/* ==========================================
+   POPUP
+========================================== */
+
+.popup{
+
+    position:fixed;
+
+    left:50%;
+
+    top:50%;
+
+    transform:translate(-50%,-50%);
+
+   width:92%;
+
+    max-width:720px;
+
+    padding:55px;
+
+    border-radius:35px;
+
+    padding:35px;
+
+    text-align:center;
+
+    box-shadow:
+
+    0 25px 60px rgba(0,0,0,.15);
+
+    z-index:999;
+
+}
+
+.popup h2{
+
+    color:#d65083;
+
+    font-size:42px;
+
+    margin-bottom:25px;
+
+}
+
+.popup p{
+
+    .popup p{
+
+    font-size:24px;
+
+    line-height:2;
+
+}
+}
+
+.hidden{
+
+    display:none;
+
+}
+/* ==========================================
+   PAGE ANIMATION
+========================================== */
+
+.final-card{
+
+    animation:cardAppear .9s ease;
+
+}
+
+
+/* ==========================================
+   HEART ANIMATION
+========================================== */
+
+@keyframes pulse{
+
+    0%,100%{
+
+        transform:scale(1);
+
+    }
+
+    50%{
+
+        transform:scale(1.15);
+
+    }
+
+}
+
+
+/* ==========================================
+   CARD APPEAR
+========================================== */
+
+@keyframes cardAppear{
+
+    from{
+
+        opacity:0;
+
+        transform:translateY(40px) scale(.96);
+
+    }
+
+    to{
+
+        opacity:1;
+
+        transform:translateY(0) scale(1);
+
+    }
+
+}
+
+
+/* ==========================================
+   BUTTON EFFECTS
+========================================== */
+
+#yesBtn:hover{
+
+    transform:translateY(-5px) scale(1.04);
+
+    box-shadow:
+
+    0 25px 50px rgba(255,120,170,.45);
+
+}
+
+#thinkBtn:hover{
+
+    background:#fff0f5;
+
+}
+
+
+/* ==========================================
+   POPUP ANIMATION
+========================================== */
+
+.popup{
+
+    animation:popupShow .45s ease;
+
+}
+
+@keyframes popupShow{
+
+    from{
+
+        opacity:0;
+
+        transform:translate(-50%,-45%) scale(.9);
+
+    }
+
+    to{
+
+        opacity:1;
+
+        transform:translate(-50%,-50%) scale(1);
+
+    }
+
+}
+
+
+/* ==========================================
+   FLOATING HEARTS
+========================================== */
+
+.floating-heart{
+
+    position:fixed;
+
+    pointer-events:none;
+
+    font-size:22px;
+
+    color:#ff78aa;
+
+    animation:heartRise 2s linear forwards;
+
+    z-index:9999;
+
+}
+
+@keyframes heartRise{
+
+    0%{
+
+        opacity:1;
+
+        transform:translateY(0) scale(.8);
+
+    }
+
+    100%{
+
+        opacity:0;
+
+        transform:translateY(-220px) scale(1.8);
+
+    }
+
+}
+
+
+/* ==========================================
+   FALLING PETALS
+========================================== */
+
+.petal{
+
+    position:fixed;
+
+    pointer-events:none;
+
+    font-size:18px;
+
+    animation:petalFall 5s linear forwards;
+
+    z-index:9998;
+
+}
+
+@keyframes petalFall{
+
+    0%{
+
+        transform:translateY(-40px) rotate(0deg);
+
+        opacity:1;
+
+    }
+
+    100%{
+
+        transform:translateY(110vh) rotate(360deg);
+
+        opacity:0;
+
+    }
+
+}
+
+
+/* ==========================================
+   TABLET
+========================================== */
+
+@media(max-width:900px){
+
+.final-card{
+
+    padding:40px 30px;
+
+}
+
+.final-card h1{
+
+    font-size:38px;
+
+}
+
+.final-card p{
+
+    font-size:18px;
+
+}
+
+}
+
+
+/* ==========================================
+   MOBILE
+========================================== */
+
+@media(max-width:768px){
+
+body{
+
+    padding:10px;
+
+}
+
+.final-card{
+
+    width:98%;
+
+    min-height:auto;
+
+    padding:45px 28px;
+
+    border-radius:28px;
+
+}
+
+.heart{
+
+    font-size:70px;
+
+}
+
+.final-card h1{
+
+    font-size:48px;
+
+}
+
+.final-card p{
+
+    font-size:22px;
+
+    line-height:2;
+
+}
+
+.buttons{
+
+    flex-direction:column;
+
+    gap:20px;
+
+}
+
+.buttons button{
+
+    width:100%;
+
+    font-size:21px;
+
+    padding:18px;
+
+}
+
+.popup{
+
+    width:94%;
+
+    padding:40px 25px;
+
+}
+
+.popup h2{
+
+    font-size:34px;
+
+}
+
+.popup p{
+
+    font-size:21px;
+
+}
+
+}
+.popup{
+
+    backdrop-filter:blur(10px);
+
+}
+
+/* ==========================================
+   SMALL PHONES
+========================================== */
+
+@media(max-width:420px){
+
+.final-card{
+
+    padding:25px 18px;
+
+}
+
+.heart{
+
+    font-size:42px;
+
+}
+
+.final-card h1{
+
+    font-size:28px;
+
+}
+
+.final-card p{
+
+    font-size:15px;
+
+}
+
+.buttons button{
+
+    font-size:16px;
+
+}
+
+.popup h2{
+
+    font-size:22px;
+
+}
+
+.popup p{
+
+    font-size:15px;
+
+}
+
+}

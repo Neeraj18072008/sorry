@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>My Letter To You ❤️</title>
+
+    <link rel="preconnect"
+          href="https://fonts.googleapis.com">
+
+    <link rel="preconnect"
+          href="https://fonts.gstatic.com"
+          crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&family=Dancing+Script:wght@700&display=swap"
+          rel="stylesheet">
+
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='css/letter.css') }}">
+
+</head>
+
+<body>
+
+<!-- Background -->
+
+<div class="background">
+
+    <div class="blur blur1"></div>
+    <div class="blur blur2"></div>
+
+</div>
+
+<!-- Falling Flowers -->
+
+<div id="flowers"></div>
+
+<!-- Main Section -->
+
+<section class="letter-section">
+
+    <div class="letter-paper">
+
+        <!-- Left Side -->
+
+        <div class="left-panel">
+
+            <div class="photo-frame">
+
+                <img src="{{ url_for('static', filename='images/us.jpeg') }}"
+                     alt="Memory">
+
+                <span>
+
+                    One of my favourite memories ❤️
+
+                </span>
+
+            </div>
+
+            <div class="flower-card">
+
+                🌹
+
+                <h3>
+
+                    Like A Rose...
+
+                </h3>
+
+                <p>
+
+                    Just like every flower
+                    makes a garden beautiful,
+
+                    your presence made
+                    my life brighter.
+
+                </p>
+
+            </div>
+
+        </div>
+
+        <!-- Right Side -->
+
+        <div class="right-panel">
+
+            <h1>
+
+                To You ❤️
+
+            </h1>
+
+            <p class="small">
+
+                Every word below comes
+                straight from my heart.
+
+            </p>
+
+            <div id="letterText" class="letter-body">
+
+                Honey,
+                I don't even know
+                where to start.
+                But I want you to know
+                one thing first...
+                You matter to me
+                more than words
+                can explain.
+                If I ever hurt you,
+                disappointed you,
+                or made you feel sad...
+                I am deeply sorry.
+                Every memory with you
+                is something I truly treasure.
+                Thank you for every smile,
+                every laugh,
+                every conversation,
+                and every moment
+                we've shared.
+                No matter what happens,
+                I will always respect you,
+                wish the best for you,
+                and appreciate you.
+                If this little website
+                brought even one smile
+                to your face...
+                then it was worth
+                every minute spent
+                creating it.
+
+                ❤️
+
+            </div>
+
+            <div class="signature">
+
+                With Love,
+
+                <span>
+
+                    Neeraj ❤️
+
+                </span>
+
+            </div>
+
+            <button id="nextBtn">
+
+                Continue Our Story →
+
+            </button>
+
+        </div>
+
+    </div>
+
+</section>
+
+<audio id="bgMusic" loop>
+
+    <source src="{{ url_for('static', filename='music/music.mp3') }}"
+            type="audio/mpeg">
+
+</audio>
+
+<script src="{{ url_for('static', filename='js/letter.js') }}"></script>
+
+</body>
+
+</html>

@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>I'm Really Sorry ❤️</title>
+
+    <!-- Google Font -->
+
+    <link rel="preconnect"
+          href="https://fonts.googleapis.com">
+
+    <link rel="preconnect"
+          href="https://fonts.gstatic.com"
+          crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+          rel="stylesheet">
+
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='css/sorry.css') }}">
+
+</head>
+
+<body>
+
+<!-- ================= BACKGROUND ================= -->
+
+<div class="background">
+
+    <div class="blur blur1"></div>
+    <div class="blur blur2"></div>
+
+    <div class="petals">
+
+        <span>❤</span>
+        <span>❤</span>
+        <span>❤</span>
+        <span>❤</span>
+        <span>❤</span>
+
+    </div>
+
+</div>
+
+<!-- ================= PAPER ================= -->
+
+<div class="paper">
+
+    <!-- LEFT PHOTO -->
+
+    <div class="left-panel">
+
+        <div class="photo-card">
+
+            <img src="{{ url_for('static', filename='images/us.jpeg') }}"
+                 alt="Us">
+
+            <p>
+
+                My Favorite Memory ❤️
+
+            </p>
+
+        </div>
+
+    </div>
+
+
+    <!-- CENTER -->
+
+    <div class="center-panel">
+
+        <h1>
+
+            I'm Really Sorry ❤️
+
+        </h1>
+
+        <div class="divider"></div>
+
+        <p class="message">
+
+            I know I made mistakes.<br><br>
+
+            I know I hurt you.<br><br>
+
+            And for that, I feel really bad.<br><br>
+
+            ❤️<br><br>
+
+            You didn't deserve my actions,
+            my words,
+            or my behavior.<br><br>
+
+            ❤️<br><br>
+
+            You've been so important to me,
+            and losing you is the last thing
+            I ever want.<br><br>
+
+            ❤️<br><br>
+
+            I promise to be better,
+            to understand you,
+            and to always respect your feelings.<br><br>
+
+            ❤️<br><br>
+
+            Please forgive me 🥺
+
+        </p>
+
+        <button id="letterBtn">
+
+            Read My Letter →
+
+        </button>
+
+    </div>
+
+
+    <!-- RIGHT SIDE -->
+
+    <div class="right-panel">
+
+        <div class="rose-card">
+
+            <img src="{{ url_for('static', filename='images/us2.jpeg') }}"
+                 alt="Rose">
+
+            <h3>
+
+                You are like
+                a flower 🌹
+
+            </h3>
+
+            <p>
+
+                Beautiful,
+                kind,
+                and someone
+                who makes every day
+                brighter.
+
+            </p>
+
+        </div>
+
+    </div>
+
+</div>
+
+
+<!-- Music -->
+
+<audio id="bgMusic" loop>
+
+    <source src="{{ url_for('static', filename='music/music.mp3') }}"
+            type="audio/mpeg">
+
+</audio>
+
+
+<script src="{{ url_for('static', filename='js/sorry.js') }}"></script>
+
+</body>
+
+</html>

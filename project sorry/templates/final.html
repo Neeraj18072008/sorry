@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>One Last Thing ❤️</title>
+
+    <!-- Google Font -->
+
+    <link rel="preconnect"
+          href="https://fonts.googleapis.com">
+
+    <link rel="preconnect"
+          href="https://fonts.gstatic.com"
+          crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+          rel="stylesheet">
+
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='css/final.css') }}">
+
+</head>
+
+<body>
+
+<!-- ===========================
+BACKGROUND
+=========================== -->
+
+<div class="background">
+
+    <div class="blur blur1"></div>
+    <div class="blur blur2"></div>
+
+</div>
+
+
+<!-- ===========================
+MAIN CARD
+=========================== -->
+
+<div class="final-card">
+
+    <div class="heart">
+
+        ❤️
+
+    </div>
+
+    <h1>
+
+        Thank You...
+
+    </h1>
+
+    <p>
+
+        Thank you for reading everything.
+
+        <br><br>
+
+        Every word came from my heart.
+
+        <br><br>
+
+        I know I can't change what has already happened,
+
+        but I hope I can become someone
+
+        who makes you smile again.
+
+        <br><br>
+
+        Whatever you decide,
+
+        thank you for giving me your time.
+
+        <br><br>
+
+        You'll always be someone
+
+        very special to me. 🌸
+
+    </p>
+
+
+    <!-- BUTTONS -->
+
+    <div class="buttons">
+
+        <button id="yesBtn">
+
+            ❤️ Yes
+
+        </button>
+
+        <button id="thinkBtn">
+
+            🌸 Still Thinking
+
+        </button>
+
+    </div>
+
+</div>
+
+
+<!-- ===========================
+POPUP
+=========================== -->
+
+<div class="popup hidden" id="popup">
+
+    <h2 id="popupTitle"></h2>
+
+    <p id="popupText"></p>
+
+</div>
+
+
+<!-- MUSIC -->
+
+<audio id="bgMusic" loop>
+
+    <source src="{{ url_for('static', filename='music/music.mp3') }}"
+            type="audio/mpeg">
+
+</audio>
+
+<script src="{{ url_for('static', filename='js/final.js') }}"></script>
+
+</body>
+
+</html>
